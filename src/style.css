@@ -37,3 +37,16 @@
   font-family: monospace;
 
 }
+
+
+
+
+
+.refresh-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
