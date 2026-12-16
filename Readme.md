@@ -1,1 +1,1 @@
-https://orarendzskb.netlify.app
+https://csengeteskd.netlify.app/

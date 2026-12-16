@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { renderClock, renderInfo, renderRules } from './render';
 import './style.css';
 import { getData, getLessonInfo } from './util';
@@ -37,3 +38,15 @@ window.handleUpdate = function handleUpdate() {
 
 }
 
+=======
+import { getRules, renderClock } from './render'
+import './style.css'
+import { getData, url } from './util'
+
+getData(url, getRules)
+renderClock(); 
+setInterval(renderClock, 1000);
+
+document.querySelector(".options").addEventListener("change", renderClock);
+document.querySelector(".refresh-btn").addEventListener("click", renderClock);
+>>>>>>> 229af1d7935f86444afad834d460a1d5106ba034

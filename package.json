@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "timatable",
+=======
+  "name": "csengetes",
+>>>>>>> 229af1d7935f86444afad834d460a1d5106ba034
   "version": "0.0.0",
   "private": true,
   "type": "module",

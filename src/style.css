@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
   min-height: 100vh;
   margin: 0;
@@ -36,6 +37,57 @@ button {
   background-color: blue;
   color: white;
   padding: 8px;
+=======
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+#app{
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(236, 233, 232);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rules{
+  height: 300px;
+  width: 500px;
+  background-color: rgb(151, 151, 206);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.clock{
+  text-align: center;
+  font-size: 64px;
+  font-weight: bold;
+  color: #6366f1;
+  letter-spacing: 3px;
+  padding: 40px 0;
+  font-family: monospace;
+
+}
+
+
+
+
+
+.refresh-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+>>>>>>> 229af1d7935f86444afad834d460a1d5106ba034
   border-radius: 5px;
   cursor: pointer;
 }
